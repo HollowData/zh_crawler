@@ -5,3 +5,6 @@
 2026-11-28 14:50:40,888 [INFO] 成功写入 10 条热搜到 hotresearch/2026_11_28/2026_11_28_14.txt
 2026-11-28 14:50:41,836 [ERROR] 请求失败：403 Client Error: Forbidden for url: https://www.zhihu.com/api/v3/feed/topstory/hot-lists/total?limit=50&desktop=true
 2026-11-28 14:50:41,836 [ERROR] 没有获取到热榜数据，退出。
+2026-11-28 21:58:02,562 [INFO] 成功写入 10 条热搜到 hotresearch/2026_11_28/2026_11_28_21.txt
+2026-11-28 21:58:03,423 [ERROR] 请求失败：401 Client Error: Authorization Required for url: https://www.zhihu.com/api/v3/feed/topstory/hot-lists/total?limit=50&desktop=true
+2026-11-28 21:58:03,423 [ERROR] 没有获取到热榜数据，退出。
